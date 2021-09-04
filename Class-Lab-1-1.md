@@ -1,4 +1,3 @@
-# Class Lab 1-1
 This lab involved setting up a Windows 10 VM and practice interpreting commands in the Command Prompt terminal for Windows. 
 ## Setting up a Windows 10 VM
 * To change the Network Adapter type you have to go to the settings on VMware and go under the VM tab and navigate to settings. You will then click on the Network Adapter Device and pick the bridged option. 
