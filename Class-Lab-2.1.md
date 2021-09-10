@@ -9,6 +9,6 @@ In the same place that you found the networking devices and end devices you will
 ## Accessing Command-Line Terminal
 You first have to go into each PC and assign each an IP address, a subnet mask will be assigned automatically but you can change it if you would like. To do that you will click on the PC and go to the “Config” tab and click on the fast ethernet option. This will let you configure the IP address. Once you have the PCs set up you are now ready to ping them. You will go into one of the PCs and click on the Desktop tab, this will pull up a couple of different applications. Then you click on the command line application and use it just as you would on a physical machine, using the ping command. 
 
-
+Link to the Google Doc version: https://docs.google.com/document/d/1BT9EBxJWjcNRkUU_botS_eM91Z1hA46DGmOUaVi6j3E/edit?usp=sharing
 
 
