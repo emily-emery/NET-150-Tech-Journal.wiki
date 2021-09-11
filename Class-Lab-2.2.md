@@ -2,13 +2,13 @@ In this lab, we looked at what MAC addresses are and how they are used in LAN co
 Important Vocabulary
 Default Gateway: The IP address of the networking device that connects to the public network. This allows for the LAN to have private addresses for the connected devices and then have one IP address that communicates outside of the local network. 
 
-**MAC Address: **The unique address assigned to every network adapter.
+**MAC Address: ** The unique address assigned to every network adapter.
 
 **IP Addresses:** Made up of Network ID and Host ID.
 
 **Network ID:** The first part of an IP address that identifies which network you are trying to connect to.
 
-**Host ID: **The last part of the IP address that tells the network adapter which device you are looking for on that network. 
+**Host ID: ** The last part of the IP address that tells the network adapter which device you are looking for on that network. 
 
 **Ipconfig:** This tells you a brief summary of the NIC, so the IP address, subnet mask, and default gateway for all the NIC. 
 
