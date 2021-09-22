@@ -23,3 +23,4 @@ To enter Simulation Mode in Packet Tracer you will click on the simulation optio
 **Setting Packet Types in Simulation Mode**
 In the window that pops up, you will select the edit filters button on the bottom and either check or uncheck the boxes until only the events you want to see are checked. You can then just exit that pop-up window for the filters and now you should be able to see the filters you want in the event window pop-up. 
 
+Link to Google Doc Version: https://docs.google.com/document/d/13EvpqXnktiN2jfo94yoKLVB6n4Vm-mKuiX4uug1yHdA/edit?usp=sharing
