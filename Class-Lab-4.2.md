@@ -26,3 +26,5 @@ There is also usually a type and VLAN section in the actual table that the switc
 | 0030.a3a4.1d64   |   Fa0/1  |
 | 0050.0f5d.1c68   |   Fa0/3  |
 | 0050.0fb8.1db3   |   Fa0/4  |
+
+Link to Google Docs version: https://docs.google.com/document/d/1S2tEuIsTovY57DWf_cgEV0LT77-LKNKTvJK9Mu5dwYc/edit?usp=sharing
