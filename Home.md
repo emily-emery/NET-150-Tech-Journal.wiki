@@ -9,3 +9,11 @@
 [[Class Lab 3.1]]
 
 [[Class Lab 4.1]]
+
+[[Class Lab 4.2]]
+
+[[Class Lab 4.3]]
+
+[[Class Lab 5.1]]
+
+[[Class Lab 6.2]]
