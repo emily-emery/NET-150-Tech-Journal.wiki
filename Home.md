@@ -17,3 +17,5 @@
 [[Class Lab 5.1]]
 
 [[Class Lab 6.2]]
+
+[[Class Lab 7.1]]
