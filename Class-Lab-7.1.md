@@ -1,7 +1,8 @@
 In this lab, we started to look at variable-length subnet masking (VLSM) which allows for networks to be more efficiently used. We also created the network on Packet Tracer and represented how packets move between the different subnets. 
 
-**Important Vocabulary:**
-VLSM: Variable-Length Subnet Masking, this is to create more efficient networks so that the subnets are related to the actual size of subnet needed. If you need 10 hosts you will use the CIDR with the closest amount of host IDs that is over what is needed. 
+## Important Vocabulary:
+
+**VLSM:** Variable-Length Subnet Masking, this is to create more efficient networks so that the subnets are related to the actual size of subnet needed. If you need 10 hosts you will use the CIDR with the closest amount of host IDs that is over what is needed. 
 
 **Usable Hosts:** This is how many hosts can be used in a subnet. The first host is always one more than the network start and the last hose is always one less than the broadcast host. 
 
