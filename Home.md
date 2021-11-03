@@ -19,3 +19,9 @@
 [[Class Lab 6.2]]
 
 [[Class Lab 7.1]]
+
+[[Class Lab 9.1]]
+
+[[Class Lab 9.2]]
+
+[[Class Lab 10.1]]
