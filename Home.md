@@ -25,3 +25,7 @@
 [[Class Lab 9.2]]
 
 [[Class Lab 10.1]]
+
+[[Class Lab 11.1]]
+
+[[Class Lab 11.2]]
